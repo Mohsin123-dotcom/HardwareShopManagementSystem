@@ -1,0 +1,8 @@
+using Microsoft.Data.Sqlite;
+
+string connectionString = "Data Source=HardwareShop.db";
+
+using (var connection = new SqliteConnection(connectionString))
+{
+    connection.Open();
+}
